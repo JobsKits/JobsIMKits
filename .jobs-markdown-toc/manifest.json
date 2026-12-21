@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "files": [
+    "README.md",
+    "代码/接入示例/README.md",
+    "代码/项目代码/HarmonyOS/ArkTS/README.md",
+    "代码/项目代码/HarmonyOS/Cangjie/README.md",
+    "代码/项目代码/README.md",
+    "代码/项目代码/iOS/ObjectiveC/README.md",
+    "代码/项目代码/iOS/Swift/README.md",
+    "测试/README.md",
+    ".jobs-markdown-toc/README.md"
+  ],
+  "countOnly": [
+    "代码/项目代码/Android/Java/README.md",
+    "代码/项目代码/Android/Kotlin/README.md",
+    "代码/项目代码/Flutter/JobsIMHostChat/README.md"
+  ]
+}
