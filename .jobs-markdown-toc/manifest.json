@@ -1,6 +1,7 @@
 {
   "version": 1,
   "files": [
+    ".github/Distribution/README.md",
     "README.md",
     "代码/接入示例/README.md",
     "代码/项目代码/HarmonyOS/ArkTS/README.md",

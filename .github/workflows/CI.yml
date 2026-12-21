@@ -1,0 +1,61 @@
+name: JobsIMKits distribution CI
+
+on:
+  push:
+    branches: ['**']
+  pull_request:
+  workflow_dispatch:
+  workflow_call:
+    inputs:
+      release:
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  sdk:
+    name: JobsIMKits · unpack and exercise the SDK
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    env:
+      PRODUCT: JobsIMKits
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '24'
+          cache: npm
+          cache-dependency-path: .github/Distribution/package-lock.json
+      - name: Check Node, browser and native toolchain
+        run: |
+          node -v
+          google-chrome --version
+      - name: Install the locked browser driver
+        working-directory: .github/Distribution
+        run: npm ci --no-audit --no-fund
+      - name: Verify packaging and release contracts
+        run: node --test .github/Distribution/package.test.mjs .github/Distribution/release.test.mjs
+      - name: Package the explicit developer files
+        run: node .github/Distribution/package.mjs "$PRODUCT" "$RUNNER_TEMP/packages-$PRODUCT"
+      - name: Check the actual archive and run its regression and load tests
+        run: |
+          CHROME_BIN="$(command -v google-chrome)"
+          export CHROME_BIN
+          node .github/Distribution/verify.mjs "$PRODUCT" "$RUNNER_TEMP/packages-$PRODUCT/$PRODUCT-SDK.tar.gz"
+      - name: Hand off the validated SDK
+        if: ${{ success() && inputs.release }}
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: packages-JobsIMKits
+          path: ${{ runner.temp }}/packages-JobsIMKits/
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 3
