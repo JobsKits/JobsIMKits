@@ -19,7 +19,7 @@
 
 > 当前总行数：15（有效行，不计空行、以 # 开头的行和代码围栏行，代码正文计入）
 
-此目录同时适用于独立项目、宿主内嵌副本与 SDK 压缩包。查看[示例宿主](../接入示例/README.md)，或从[项目说明](../../README.md)选择对应平台。集成脚本读取[组件清单](./jobsim-kits.json)，核对其中的 `webSHA256` 和 [Web 共享脚本](./Web/JobsIMHostChat.js) 后才载入组件。
+此目录同时适用于独立项目、宿主内嵌副本与 SDK 压缩包。查看[示例宿主](../.接入示例/README.md)，或从[项目说明](../README.md)选择对应平台。集成脚本读取[组件清单](./jobsim-kits.json)，核对其中的 `webSHA256` 和 [Web 共享脚本](./Web/JobsIMHostChat.js) 后才载入组件。
 
 ## 一、<span id="platforms">按平台接入</span> <a href="#前言" style="font-size:17px; color:green;"><b>🔼</b></a> <a href="#🔚" style="font-size:17px; color:green;"><b>🔽</b></a>
 

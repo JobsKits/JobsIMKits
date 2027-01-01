@@ -61,7 +61,7 @@
 
 ## 三、<span id="example">接入示例与验证</span> <a href="#前言" style="font-size:17px; color:green;"><b>🔼</b></a> <a href="#🔚" style="font-size:17px; color:green;"><b>🔽</b></a>
 
-[PortableChat.ets](../../../接入示例/HarmonyOS/ArkTS/PortableChat.ets) 是可复制到宿主页面中的挂载示例。[HostIndex.ets](../../../接入示例/HarmonyOS/ArkTS/HostIndex.ets) 是隔离测试宿主的首页，使用本地合成的异步历史和发送回执。将两份文件复制到宿主 `entry/src/main/ets/pages/`，把 `HostIndex.ets` 命名为 `Index.ets`，再编译宿主 HAP。
+[PortableChat.ets](../../../.测试/接入验证/HarmonyOS/ArkTS/PortableChat.ets) 是可复制到宿主页面中的挂载示例。[HostIndex.ets](../../../.测试/接入验证/HarmonyOS/ArkTS/HostIndex.ets) 是隔离测试宿主的首页，使用本地合成的异步历史和发送回执。将两份文件复制到宿主 `entry/src/main/ets/pages/`，把 `HostIndex.ets` 命名为 `Index.ets`，再编译宿主 HAP。
 
 在具备 `--experimental-transform-types` 的 Node.js 24 环境下，可在本目录直接运行会话规则测试。
 

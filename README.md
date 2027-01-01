@@ -32,17 +32,19 @@ JobsIMKits 提供一对一单聊和群聊聊天室，可嵌入宿主应用。
 
 **支持平台**　支持 Web、iOS、Android，提供 Flutter 与 React Native 示例。鸿蒙组件的编译范围和真机验证状态见下文。
 
+[接入说明](./.接入示例/README.md) · [离线网页](./.接入示例/index.html) · [接口参考](./.接入示例/api.html)
+
 ## 一、<span id="product-capabilities">组件演示与交付</span> <a href="#前言" style="font-size:17px; color:green;"><b>🔼</b></a> <a href="#🔚" style="font-size:17px; color:green;"><b>🔽</b></a>
 
-组件展示会话，处理消息输入和失败重试。宿主负责登录和授权，并提供消息收发接口。组件包可以整体复制或改名，也可以按[平台清单](./代码/项目代码/README.md)选用所需模块。开发包保留 `代码/项目代码` 层级，官网及[测试入口](./测试/README.md)随源码提供。
+组件展示会话，处理消息输入和失败重试。宿主负责登录和授权，并提供消息收发接口。组件包可以整体复制或改名，也可以按[平台清单](./项目代码/README.md)选用所需模块。开发包保留 `项目代码` 层级，官网及[测试入口](./.测试/README.md)随源码提供。
 
 - **支持平台**　[Web 浏览器](#web)及[原生应用](#native)，包括 [**iOS**](https://developer.apple.com/ios/)、[**Android**](https://developer.android.com/) 和 [**HarmonyOS**](https://developer.huawei.com/consumer/cn/harmonyos/)。
-- **鸿蒙验证**　[ArkTS 组件](./代码/项目代码/HarmonyOS/ArkTS/README.md)已编译。[仓颉版](./代码/项目代码/HarmonyOS/Cangjie/README.md)仅完成会话核心交叉编译，完整界面待构建。两者均待真机验证。
-- **跨端框架**　[Flutter](#flutter) 和 [React Native](./代码/项目代码/RN/README.md) 均有[接入示例](./代码/接入示例/README.md)，后者仅支持文本会话。
+- **鸿蒙验证**　[ArkTS 组件](./项目代码/HarmonyOS/ArkTS/README.md)已编译。[仓颉版](./项目代码/HarmonyOS/Cangjie/README.md)仅完成会话核心交叉编译，完整界面待构建。两者均待真机验证。
+- **跨端框架**　[Flutter](#flutter) 和 [React Native](./项目代码/RN/README.md) 均有[接入示例](./.接入示例/README.md)，后者仅支持文本会话。
 
-<span id="site">组件演示</span>　打开 [JobsIMKits 官网](https://jobskits.github.io/JobsIM/JobsIMKits/)或[离线首页](./官网/index.html)。顶栏可选跟随系统、白天或黑夜，默认跟随系统。浏览器会记住选择。顶部导航直达快速接入、[选择开发平台](./官网/index.html#platforms)、Web 单聊语音接入、回归测试报告和[工程评分](./官网/index.html#engineering-score)。窄屏展开「页面导航」可查看全部分组，滚动时顶栏常驻，当前组名停在顶栏下方，读完本组后移出。右下角只显示可用的方向，点击即到页首或页尾。拖动三维气泡或按左右方向键旋转，按 Home 复位。切换群聊会显示第三个参与者。在 `官网/Src` 执行 `npm ci` 和 `npm run build` 可从[场景源码](./官网/Src/Scene.js)重建离线脚本。查看[回归测试](./官网/index.html#test-report)，可切换单聊和聊天室、试发消息并复制接入代码。文字、图片和试发消息旁显示本地时间，切换会话或语言时保留原发送时间。演示无需登录，也不连接聊天服务，刷新页面会清空试发内容。[Web 单聊语音接入示例](./官网/index.html#host-voice)可在同一页查看。报告只列当期数据，蓝色小问号说明每项如何计数、测了什么。电脑悬停查看，移开即收起。手机轻点查看，再点或点空白处收起。
+<span id="site">组件演示</span>　打开 [JobsIMKits 官网](https://jobskits.github.io/JobsIM/JobsIMKits/)或[离线首页](./.官网/index.html)。顶栏可选跟随系统、白天或黑夜，默认跟随系统。浏览器会记住选择。顶部导航直达快速接入、[选择开发平台](./.官网/index.html#platforms)、Web 单聊语音接入、回归测试报告和[工程评分](./.官网/index.html#engineering-score)。窄屏展开「页面导航」可查看全部分组，滚动时顶栏常驻，当前组名停在顶栏下方，读完本组后移出。右下角只显示可用的方向，点击即到页首或页尾。拖动三维气泡或按左右方向键旋转，按 Home 复位。切换群聊会显示第三个参与者。在 `.官网/Src` 执行 `npm ci` 和 `npm run build` 可从[场景源码](./.官网/Src/Scene.js)重建离线脚本。查看[回归测试](./.官网/index.html#test-report)，可切换单聊和聊天室、试发消息并复制接入代码。文字、图片和试发消息旁显示本地时间，切换会话或语言时保留原发送时间。演示无需登录，也不连接聊天服务，刷新页面会清空试发内容。[Web 单聊语音接入示例](./.官网/index.html#host-voice)可在同一页查看。报告只列当期数据，蓝色小问号说明每项如何计数、测了什么。电脑悬停查看，移开即收起。手机轻点查看，再点或点空白处收起。
 
-**组件交付**　在 JobsIMKits 独立项目中，CI 验收 `JobsIMKits-SDK.tar.gz`，Release 按版本标签创建草稿。构建说明见独立项目的 `.github/Distribution/README.md`。JobsIM 内嵌副本由宿主另行验收。本地编译、调试与离线接入文件放入 `发布包/`，由 Git 忽略。
+**组件交付**　在 JobsIMKits 独立项目中，CI 验收 `JobsIMKits-SDK.tar.gz`，Release 按版本标签创建草稿。构建说明见独立项目的 `.github/Distribution/README.md`。JobsIM 内嵌副本由宿主另行验收。本地编译、调试与离线接入文件放入 `.发布包/`，由 Git 忽略。
 
 ## 二、<span id="structure">目录结构</span> <a href="#前言" style="font-size:17px; color:green;"><b>🔼</b></a> <a href="#🔚" style="font-size:17px; color:green;"><b>🔽</b></a>
 
@@ -50,28 +52,27 @@ JobsIMKits 提供一对一单聊和群聊聊天室，可嵌入宿主应用。
 JobsIMKits/
 ├── LICENSE
 ├── README.md
-├── 官网/                        # 静态体验页，随源码提供
-├── TODO/TODO.md
-├── 代码/
-│   ├── 接入示例/                 # 六端宿主与示例页面
-│   └── 项目代码/
-│       ├── README.md
-│       ├── jobsim-kits.json      # 接入版本和浏览器脚本 SHA-256
-│       ├── Web/
-│       │   ├── DirectChat.js
-│       │   ├── ChatRoom.js
-│       │   └── JobsIMHostChat.js
-│       ├── Flutter/JobsIMHostChat/
-│       ├── RN/                   # React Native · TypeScript
-│       ├── iOS/                  # ObjectiveC、Swift
-│       ├── Android/              # Java、Kotlin
-│       └── HarmonyOS/            # ArkTS、Cangjie
-└── 测试/                         # 源码测试入口
+├── .官网/                        # 静态体验页，随源码提供
+├── .TODO/TODO.md
+├── .接入示例/                     # 隐藏目录，含 Markdown、网页与接口参考
+├── 项目代码/
+│   ├── README.md
+│   ├── jobsim-kits.json      # 接入版本和浏览器脚本 SHA-256
+│   ├── Web/
+│   │   ├── DirectChat.js
+│   │   ├── ChatRoom.js
+│   │   └── JobsIMHostChat.js
+│   ├── Flutter/JobsIMHostChat/
+│   ├── RN/                   # React Native · TypeScript
+│   ├── iOS/                  # ObjectiveC、Swift
+│   ├── Android/              # Java、Kotlin
+│   └── HarmonyOS/            # ArkTS、Cangjie
+└── .测试/                         # 源码测试入口
 ```
 
 ## 三、<span id="web">Web 挂载</span> <a href="#前言" style="font-size:17px; color:green;"><b>🔼</b></a> <a href="#🔚" style="font-size:17px; color:green;"><b>🔽</b></a>
 
-将 `代码/项目代码/Web/` 整体复制到宿主的可信同源静态目录。单聊从 [DirectChat.js](./代码/项目代码/Web/DirectChat.js) 导入，聊天室从 [ChatRoom.js](./代码/项目代码/Web/ChatRoom.js) 导入。也可通过经典脚本加载 [JobsIMHostChat.js](./代码/项目代码/Web/JobsIMHostChat.js)，访问 `JobsIMDirectChat` 或 `JobsIMChatRoom`。两个入口分别要求目标声明 `kind: "direct"` 或 `kind: "group"`，目标类型由宿主后端根据真实会话确认。
+将 `项目代码/Web/` 整体复制到宿主的可信同源静态目录。单聊从 [DirectChat.js](./项目代码/Web/DirectChat.js) 导入，聊天室从 [ChatRoom.js](./项目代码/Web/ChatRoom.js) 导入。也可通过经典脚本加载 [JobsIMHostChat.js](./项目代码/Web/JobsIMHostChat.js)，访问 `JobsIMDirectChat` 或 `JobsIMChatRoom`。两个入口分别要求目标声明 `kind: "direct"` 或 `kind: "group"`，目标类型由宿主后端根据真实会话确认。
 
 `mount` 创建可拖动的浮钮，`mountPanel` 将聊天面板直接嵌入页面。浮钮默认仅显示蓝底白色耳麦。鼠标悬停或键盘聚焦时展开本地化文字，触屏点按即可进入。宿主可用同步的 `beforeOpen()` 触发自己的登录入口，返回 `false` 时停止打开面板和解析会话。宿主切换语言时，调用返回对象的 `setLabel(文字)` 更新按钮，保留拖动位置与当前会话。自定义入口可用 `createSupportIcon()` 创建同款图标，纯图标按钮需提供本地化的 `aria-label`。
 
@@ -121,7 +122,7 @@ target.voiceCall = {
 
 ## 四、<span id="flutter">Flutter 挂载</span> <a href="#前言" style="font-size:17px; color:green;"><b>🔼</b></a> <a href="#🔚" style="font-size:17px; color:green;"><b>🔽</b></a>
 
-将[随包组件](./代码/项目代码/Flutter/JobsIMHostChat/README.md)复制到 [**Flutter**](https://flutter.dev/) 宿主的 `Packages/JobsIMHostChat`，在宿主的 `pubspec.yaml` 声明本地依赖。
+将[随包组件](./项目代码/Flutter/JobsIMHostChat/README.md)复制到 [**Flutter**](https://flutter.dev/) 宿主的 `Packages/JobsIMHostChat`，在宿主的 `pubspec.yaml` 声明本地依赖。
 
 ```yaml
 dependencies:
@@ -140,13 +141,13 @@ dependencies:
 
 | 平台 | 语言 | 接入方式 |
 | --- | --- | --- |
-| [**iOS**](https://developer.apple.com/ios/) | [**Objective-C**](https://developer.apple.com/library/archive/documentation/Cocoa/Conceptual/ProgrammingWithObjectiveC/Introduction/Introduction.html) | 在宿主 `Podfile` 用 `:path` 引入 [Objective-C UIKit Pod](./代码/项目代码/iOS/ObjectiveC/README.md) |
-| iOS | <u>[**Swift**](https://www.swift.org/)</u> | 在宿主 `Podfile` 用 `:path` 引入 [Swift UIKit Pod](./代码/项目代码/iOS/Swift/README.md) |
-| [**React Native**](https://reactnative.dev/) | TypeScript | 导入 [RN 组件](./代码/项目代码/RN/README.md)，见 [Expo 宿主](./代码/接入示例/RN/App.tsx) |
-| [**Android**](https://developer.android.com/) | [**Java**](https://openjdk.org/) | 在宿主 [**Gradle**](https://gradle.org/) 工程中引入 [Java Android Library](./代码/项目代码/Android/Java/README.md) |
-| Android | [**Kotlin**](https://kotlinlang.org/) | 在宿主 Gradle 工程中引入 [Kotlin Android Library](./代码/项目代码/Android/Kotlin/README.md) |
-| [**HarmonyOS**](https://developer.huawei.com/consumer/cn/) | ArkTS | 在 DevEco 工程导入 [ArkTS 组件](./代码/项目代码/HarmonyOS/ArkTS/README.md) |
-| HarmonyOS | 仓颉 | 在仓颉应用模块导入 [仓颉组件](./代码/项目代码/HarmonyOS/Cangjie/README.md) |
+| [**iOS**](https://developer.apple.com/ios/) | [**Objective-C**](https://developer.apple.com/library/archive/documentation/Cocoa/Conceptual/ProgrammingWithObjectiveC/Introduction/Introduction.html) | 在宿主 `Podfile` 用 `:path` 引入 [Objective-C UIKit Pod](./项目代码/iOS/ObjectiveC/README.md) |
+| iOS | <u>[**Swift**](https://www.swift.org/)</u> | 在宿主 `Podfile` 用 `:path` 引入 [Swift UIKit Pod](./项目代码/iOS/Swift/README.md) |
+| [**React Native**](https://reactnative.dev/) | TypeScript | 导入 [RN 组件](./项目代码/RN/README.md)，见 [Expo 宿主](./.测试/接入验证/RN/App.tsx) |
+| [**Android**](https://developer.android.com/) | [**Java**](https://openjdk.org/) | 在宿主 [**Gradle**](https://gradle.org/) 工程中引入 [Java Android Library](./项目代码/Android/Java/README.md) |
+| Android | [**Kotlin**](https://kotlinlang.org/) | 在宿主 Gradle 工程中引入 [Kotlin Android Library](./项目代码/Android/Kotlin/README.md) |
+| [**HarmonyOS**](https://developer.huawei.com/consumer/cn/) | ArkTS | 在 DevEco 工程导入 [ArkTS 组件](./项目代码/HarmonyOS/ArkTS/README.md) |
+| HarmonyOS | 仓颉 | 在仓颉应用模块导入 [仓颉组件](./项目代码/HarmonyOS/Cangjie/README.md) |
 
 ### 5.1、<span id="native-transport">宿主传输</span> <a href="#前言" style="font-size:17px; color:green;"><b>🔼</b></a> <a href="#🔚" style="font-size:17px; color:green;"><b>🔽</b></a>
 
@@ -161,7 +162,7 @@ dependencies:
 ## 六、<span id="verification">复制后验证</span> <a href="#前言" style="font-size:17px; color:green;"><b>🔼</b></a> <a href="#🔚" style="font-size:17px; color:green;"><b>🔽</b></a>
 
 - 将组件包复制到带空格的新目录并改名，确认 Web 导入路径、Flutter 本地依赖或原生模块引用都指向这份副本。
-- 核对 [Web 共享脚本](./代码/项目代码/Web/JobsIMHostChat.js)的 SHA-256 与[组件清单](./代码/项目代码/jobsim-kits.json)中的 `webSHA256` 一致。修改脚本时同步更新摘要。
+- 核对 [Web 共享脚本](./项目代码/Web/JobsIMHostChat.js)的 SHA-256 与[组件清单](./项目代码/jobsim-kits.json)中的 `webSHA256` 一致。修改脚本时同步更新摘要。
 - 用两个账号验证单聊和群聊的历史记录、文本收发及已启用的图片功能。确认会话类型不匹配时组件拒绝打开会话，移除成员后宿主拒绝该成员读写。
 - 模拟发送失败并用原客户端消息 ID 重试，确认消息只出现一次。切换账号、切换会话或卸载组件后，确认旧请求的迟到响应不会显示在新会话中。
 

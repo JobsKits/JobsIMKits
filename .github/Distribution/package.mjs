@@ -83,7 +83,7 @@ function sdk(product, dir, out) {
   assert.equal(receipt.schema, 'jobsim-kits-v1')
   assert.equal(sha(join(stage, codeRoot, 'Web/JobsIMHostChat.js')), receipt.webSHA256)
   writeFileSync(join(stage, 'Usage.txt'), [
-    '从 README.md 了解宿主接入约定，代码/项目代码/Web/ 下是完整的浏览器模块。',
+    '从 README.md 了解宿主接入约定，项目代码/Web/ 下是完整的浏览器模块。',
     'iOS、Android、Flutter、React Native 和 HarmonyOS 提供宿主开发源码，需要平台工具链和宿主身份校验。',
     '原生客户端、完整站点与独立测试宿主请查看同一标签下的 JobsIMKits 源码。',
   ].join('\n')+'\n')

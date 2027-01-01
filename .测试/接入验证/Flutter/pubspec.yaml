@@ -6,7 +6,7 @@ dependencies:
   flutter:
     sdk: flutter
   jobsim_host_chat:
-    path: ../../项目代码/Flutter/JobsIMHostChat
+    path: ../../../项目代码/Flutter/JobsIMHostChat
 dev_dependencies:
   flutter_test:
     sdk: flutter

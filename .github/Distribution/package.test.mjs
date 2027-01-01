@@ -15,12 +15,12 @@ function scratch(t) {
 test('the SDK allowlist excludes local tools, credentials and test hosts', () => {
   const files = kitFiles
   for (const name of ['index.tsx','session.ts','session.test.mjs','README.md','package.json']) {
-    assert.ok(files.includes('代码/项目代码/RN/' + name))
+    assert.ok(files.includes('项目代码/RN/' + name))
   }
-  assert.ok(files.includes('代码/项目代码/jobsim-kits.json'))
-  assert.ok(files.every(name => ['LICENSE', 'README.md'].includes(name) || name.startsWith('代码/项目代码/')))
-  assert.ok(files.includes('代码/项目代码/Web/DirectChat.js'))
-  assert.ok(files.includes('代码/项目代码/Web/ChatRoom.js'))
+  assert.ok(files.includes('项目代码/jobsim-kits.json'))
+  assert.ok(files.every(name => ['LICENSE', 'README.md'].includes(name) || name.startsWith('项目代码/')))
+  assert.ok(files.includes('项目代码/Web/DirectChat.js'))
+  assert.ok(files.includes('项目代码/Web/ChatRoom.js'))
   for (const file of files) assert.doesNotMatch(file,/node_modules|\.pem$|\.key$|\.env|Pods\/|SmokeHost|项目相关报告/)
 })
 
@@ -45,9 +45,9 @@ test('copy only selected files, reject missing, empty, linked, private or escapi
 })
 
 test('SDK docs keep local paths and identify source-only content', () => {
-  const link = '[Web](./代码/项目代码/Web/DirectChat.js)'
+  const link = '[Web](./项目代码/Web/DirectChat.js)'
   assert.equal(sdkReadme('README.md', link), link)
-  const label = sdkReadme('README.md', '[官网](./官网/index.html)')
+  const label = sdkReadme('README.md', '[官网](./.官网/index.html)')
   assert.match(label, /同标签源码/)
   assert.doesNotMatch(label, /\]\(/)
   assert.throws(() => sdkReadme('README.md', '[missing](./missing)'))
@@ -63,16 +63,16 @@ test('every supported platform and binding ships a real source example in the re
     Web: ['index.html'],
     iOS: ['Swift/SmokeHost/main.swift', 'ObjectiveC/SmokeHost/main.m']
   }
-  const platforms = new Set(kitFiles.filter(f => f.startsWith('代码/项目代码/') && f.split('/').length > 3)
-    .map(f => f.split('/')[2]))
+  const platforms = new Set(kitFiles.filter(f => f.startsWith('项目代码/') && f.split('/').length > 2)
+    .map(f => f.split('/')[1]))
   assert.deepEqual([...platforms].sort(), Object.keys(examples).sort())
-  const folder = join(root, '代码/接入示例')
+  const folder = join(root, '.接入示例')
   const index = readFileSync(join(folder, 'README.md'), 'utf8')
   for (const [platform, entries] of Object.entries(examples)) {
     for (const entry of entries) {
-      const source = readFileSync(join(folder, platform, entry), 'utf8')
+      const source = readFileSync(join(root, '.测试/接入验证', platform, entry), 'utf8')
       assert.match(source, /jobsim/i)
-      assert.ok(index.includes('./' + platform + '/' + entry), entry)
+      assert.ok(index.includes('../.测试/接入验证/' + platform + '/' + entry), entry)
     }
   }
 })

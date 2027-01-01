@@ -57,7 +57,7 @@
 
 ## 三、<span id="example">接入示例与验证</span> <a href="#前言" style="font-size:17px; color:green;"><b>🔼</b></a> <a href="#🔚" style="font-size:17px; color:green;"><b>🔽</b></a>
 
-[portable_chat.cj](../../../接入示例/HarmonyOS/Cangjie/portable_chat.cj) 提供宿主页内的两个打开入口。可复制到宿主的仓颉源码目录，将首行包名改为当前应用模块所用的包名，再传入宿主的已授权目标和 ID 生成函数。
+[portable_chat.cj](../../../.测试/接入验证/HarmonyOS/Cangjie/portable_chat.cj) 提供宿主页内的两个打开入口。可复制到宿主的仓颉源码目录，将首行包名改为当前应用模块所用的包名，再传入宿主的已授权目标和 ID 生成函数。
 
 2026-12-20，现版会话核心已使用[仓颉编译器 1.2.1](https://cangjie-lang.cn/download/1.2.1)在 MacOS ARM64 上编译并运行。10,000 条历史后连续 1,000 次回执、身份冲突恢复、重试、补洞、缩窗和清空快照的规则测试通过。可在本目录复验。
 

@@ -28,7 +28,7 @@
 
 JobsIMKits 独立构建和发布。将该项目根目录作为仓库根即可使用本工作流。无需检出 JobsIM 或其他同级产品。宿主项目内的依赖副本由宿主单独验证，发布新版本不会自动覆盖副本。
 
-压缩包 `JobsIMKits-SDK.tar.gz` 通过[白名单](./files.mjs)和[打包脚本](./package.mjs)选取文件，版本号看标签。下载后先对照同一版本的 `SHA256SUMS` 核验压缩包，解压后查看 `Usage.txt` 和 `代码/项目代码/README.md`。请选择解压后的 `JobsIMKits` 目录接入，`代码/项目代码/jobsim-kits.json` 记录 Web 脚本摘要。完整示例、官网及报告见同一标签下的源码。
+压缩包 `JobsIMKits-SDK.tar.gz` 通过[白名单](./files.mjs)和[打包脚本](./package.mjs)选取文件，版本号看标签。下载后先对照同一版本的 `SHA256SUMS` 核验压缩包，解压后查看 `Usage.txt` 和 `项目代码/README.md`。请选择解压后的 `JobsIMKits` 目录接入，`项目代码/jobsim-kits.json` 记录 Web 脚本摘要。完整示例、官网及报告见同一标签下的源码。
 
 包含 Web 单聊和群聊模块，以及 iOS、Android、Flutter、React Native、鸿蒙宿主接入源码。宿主负责登录、身份校验与收发消息。原生编译需要对应平台工具链。
 
@@ -48,7 +48,7 @@ JobsIMKits 独立构建和发布。将该项目根目录作为仓库根即可使
 
 ## 四、<span id="local">本地复验</span> <a href="#前言" style="font-size:17px; color:green;"><b>🔼</b></a> <a href="#🔚" style="font-size:17px; color:green;"><b>🔽</b></a>
 
-`发布包/` 保留本机产物，整个目录由 Git 忽略。请在独立、干净的仓库副本根目录执行，准备 [**Node.js**](https://nodejs.org/) 24、Chrome、tar。首次运行需要联网下载依赖。Chrome 位于非常规位置时，可设置 `CHROME_BIN` 指向浏览器程序。
+`.发布包/` 保留本机产物，整个目录由 Git 忽略。请在独立、干净的仓库副本根目录执行，准备 [**Node.js**](https://nodejs.org/) 24、Chrome、tar。首次运行需要联网下载依赖。Chrome 位于非常规位置时，可设置 `CHROME_BIN` 指向浏览器程序。
 
 ```sh
 (

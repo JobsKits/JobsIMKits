@@ -26,5 +26,5 @@ dependencyResolutionManagement {
 
 rootProject.name = "JobsIMKitsExample"
 include(":app", ":imJava", ":imKotlin")
-project(":imJava").projectDir = file("../../项目代码/Android/Java")
-project(":imKotlin").projectDir = file("../../项目代码/Android/Kotlin")
+project(":imJava").projectDir = file("../../../项目代码/Android/Java")
+project(":imKotlin").projectDir = file("../../../项目代码/Android/Kotlin")

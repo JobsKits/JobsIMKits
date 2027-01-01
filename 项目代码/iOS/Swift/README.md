@@ -90,8 +90,8 @@ func removeChat(_ panel: JobsIMSwiftChatPanel) {
 
 ## 四、<span id="verify">隔离宿主回归</span> <a href="#前言" style="font-size:17px; color:green;"><b>🔼</b></a> <a href="#🔚" style="font-size:17px; color:green;"><b>🔽</b></a>
 
-复制 [SmokeHost](../../../接入示例/iOS/Swift/SmokeHost/) 的入口源到一个可丢弃的原生 UIKit App 目标，使用其 `Scene.plist` 作为 Info.plist 输入，启用自动生成其余 Info.plist 字段。按上面的 Podfile 连接库副本，安装并启动模拟器 App。断言结果写入 App 数据容器的 `tmp/jobsim-kits-smoke.json`。用 `xcrun simctl get_app_container <设备ID> <Bundle ID> data` 可定位对应容器。
+复制 [SmokeHost](../../../.测试/接入验证/iOS/Swift/SmokeHost/) 的入口源到一个可丢弃的原生 UIKit App 目标，使用其 `Scene.plist` 作为 Info.plist 输入，启用自动生成其余 Info.plist 字段。按上面的 Podfile 连接库副本，安装并启动模拟器 App。断言结果写入 App 数据容器的 `tmp/jobsim-kits-smoke.json`。用 `xcrun simctl get_app_container <设备ID> <Bundle ID> data` 可定位对应容器。
 
-2026-12-04 在改名并含空格的实物目录执行 CocoaPods 安装、宿主构建及 iPhone 17 模拟器运行。9 项断言涵盖入口类型隔离、历史范围及去重、成员名、原 ID 重试、本人历史确认、迟到失败、卸载及宿主图片夹具。测试使用注入的合成数据与图片。[实测结果](../../../接入示例/iOS/Swift/SmokeHost/Result.json)
+2026-12-04 在改名并含空格的实物目录执行 CocoaPods 安装、宿主构建及 iPhone 17 模拟器运行。9 项断言涵盖入口类型隔离、历史范围及去重、成员名、原 ID 重试、本人历史确认、迟到失败、卸载及宿主图片夹具。测试使用注入的合成数据与图片。[实测结果](../../../.测试/接入验证/iOS/Swift/SmokeHost/Result.json)
 
 <a id="🔚" href="#前言" style="font-size:17px; color:green; font-weight:bold;">我是有底线的➤点我回到首页</a>

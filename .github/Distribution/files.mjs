@@ -24,5 +24,5 @@ const modules = [
   ...under('HarmonyOS/Cangjie', ['LICENSE', 'README.md', 'cjpm.toml', 'src/arkui/chat_panels.cj', 'src/chat.cj'])
 ]
 
-export const codeRoot = '代码/项目代码'
+export const codeRoot = '项目代码'
 export const kitFiles = ['LICENSE', 'README.md', ...under(codeRoot, modules)]

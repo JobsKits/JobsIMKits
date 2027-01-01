@@ -8,7 +8,7 @@
     "bundle": "expo export --platform android --platform ios"
   },
   "dependencies": {
-    "@jobs/im-kits": "file:../../项目代码/RN",
+    "@jobs/im-kits": "file:../../../项目代码/RN",
     "expo": "~58.1.0",
     "react": "19.3.0",
     "react-native": "0.88.1",

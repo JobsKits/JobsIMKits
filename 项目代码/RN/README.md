@@ -1,6 +1,6 @@
 # JobsIMKits · React Native
 
-用 npm 安装本目录的本地包，宿主提供 React 与 React Native。可运行的 [Expo 示例](../../接入示例/RN/App.tsx) 展示两种会话。该组件只处理文本和当前窗口的内存状态。
+用 npm 安装本目录的本地包，宿主提供 React 与 React Native。可运行的 [Expo 示例](../../.测试/接入验证/RN/App.tsx) 展示两种会话。该组件只处理文本和当前窗口的内存状态。
 
 ```tsx
 import { JobsIMChatRoomView, type ChatTarget } from '@jobs/im-kits'

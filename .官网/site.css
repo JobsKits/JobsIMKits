@@ -33,6 +33,7 @@ header {
   position:relative; color:var(--sub); text-decoration:none;
 }
 #sections a:hover, #sections a[aria-current] { color:var(--blue) }
+#sections .github-mark { width:1.1em; height:1.1em; flex:none; vertical-align:-.16em; margin-inline-end:.35em }
 #sections a[aria-current]::after {
   content:""; height:2px; position:absolute; inset:auto 0 1px; background:currentColor;
 }
